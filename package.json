@@ -1,0 +1,31 @@
+{
+  "name": "visa-compliance",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Visa PCI/PII Compliance Platform - Agentic AI Wireframe",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Starry-Light/visa-compliance.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Starry-Light/visa-compliance/issues"
+  },
+  "homepage": "https://github.com/Starry-Light/visa-compliance#readme",
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.11.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^7.3.0"
+  }
+}
